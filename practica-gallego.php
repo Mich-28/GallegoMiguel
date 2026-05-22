@@ -4,7 +4,7 @@
 * Script para la práctica Extra
 *
 * @author Miguel Ángel Gallego Jiménez
-* @version 1.0
+* @version 1.1
 */
 
 /**
@@ -17,7 +17,7 @@
  * lista de peliculas completa o filtrada por el año introducido
  * @internal Esta funcion es solo para desarrolladores
  */
-function listaPeliculas(PDO $DB_pdo, int $anio = null): array|false {
+function listaPelis(PDO $DB_pdo, int $anio = null): array|false {
     // En esta variable guardaremos el array con los resultados
     $listadoPeliculas = [];
 
